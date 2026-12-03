@@ -1,8 +1,4 @@
-Stand: 02.12.2026
-Teil 4 von 4
+Stand: 03.12.2026
+Teil 4 von 3
 
-Zum Schluss der Themen ein Nachruf. Warren Buffett, der berühmteste Investor der Welt, ist mit sechsundneunzig Jahren gestorben. Die STRAITS TIMES aus Singapur würdigt ihn als Vorbild für seine superreichen Kollegen. „Er gab einen großen Teil seines gewaltigen Vermögens für wohltätige Zwecke und plante, den größten Teil des Rests innerhalb weniger Jahre nach seinem Tod abzugeben." Buffett habe bis zuletzt in dem Haus in Omaha gewohnt, das er vor sieben Jahrzehnten gekauft hatte, und nach seiner inneren Punktekarte gelebt, also nach eigenen Maßstäben, ohne sich darum zu kümmern, was andere denken. Die Zeitung zitiert ihn mit dem Satz: „Meine Bedürfnisse sind einfach. Was mich mit vierzig glücklich gemacht hat, macht mich mit neunzig glücklich."
-
-Zum Schluss ein Blick auf die amerikanische Football-Liga NFL. Bei PRO FOOTBALL TALK kommentiert Mike Florio die Rückkehr des Kickers Justin Tucker, der nach einer Sperre wegen Vorwürfen des Fehlverhaltens bei Massageterminen nun für die Kansas City Chiefs antritt. Trainer Andy Reid sagte, wer sich nichts mehr habe zuschulden kommen lassen und versucht habe, sein Unrecht wiedergutzumachen, verdiene eine Chance. Florio hält dagegen: „Man darf durchaus fragen, ob er versucht hat, irgendein Unrecht wiedergutzumachen. Tucker hat die Vorwürfe stets bestritten." Und der Sender ESPN meldet, dass die Dallas Cowboys den achtmaligen Pro-Bowl-Spieler Von Miller entlassen haben, mit hundertneununddreißigeinhalb Sacks der erfolgreichste aktive Passrusher der Liga, der in dieser Saison in zwölf Spielen aber nur einen einzigen Sack schaffte.
-
-Das war die internationale Presseschau. Zu jeder Stimme kannst du nachfragen.
+Dieser Teil ist heute nicht belegt.
