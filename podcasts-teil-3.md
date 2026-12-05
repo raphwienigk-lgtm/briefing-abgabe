@@ -1,10 +1,4 @@
-Stand: 04.12.2026
-Teil 3 von 3
+Stand: 05.12.2026
+Teil 3 von 2
 
-Baby got Business hat für anderthalb Stunden die Influencerin Bonnie Strange zu Gast, die mit zwei Jahren aus Russland nach Deutschland kam und als eine der ersten Netzberühmtheiten des Landes gilt. Sie erzählt offen, wie sie sich im Jahr zweitausendneunzehn für Instagram und die Werbeindustrie komplett umbaute, mit Lippenunterspritzung, blonden Haaren und Designertaschen, schlicht weil es mehr Aufträge brachte, und zum ersten Mal ihre Version der Geburt ihrer Tochter, während der sie betrogen wurde. Die Folge enthält eine Warnung vor Themen wie psychischer und sexualisierter Gewalt. Ein ungeschönter Blick hinter die Kulissen des Influencer-Geschäfts, eher etwas für Interessierte an Medien und Marken.
-
-Aus den älteren Folgen der Woche lohnen sich fünf besonders. Bei Ronzheimer erklärt Polens Außenminister Radosław Sikorski vom Donnerstag, warum er bei russischer Sabotage in Europa inzwischen von Staatsterror spricht. Ohne Aktien wird schwer hat am Mittwoch eine Sonderfolge über Warren Buffett gebracht, seine Anfänge, den Aufbau von Berkshire Hathaway und seine größten Fehler. Doppelgänger fragt in Folge sechshundertneunzehn, ob Apple OpenAI kaufen könnte und wie viel von Nvidias Umsatz in Südostasien in Wahrheit nach China geht. Wissenschaft im Brennpunkt erzählt, wie Ärzte in nur sechs Monaten eine Genschere-Therapie für ein einziges Baby mit einer seltenen Stoffwechselstörung entwickelten. Und Radiowissen rekonstruiert die Cholera-Epidemie von Hamburg im Jahr achtzehnhundertzweiundneunzig mit über achttausendsechshundert Toten, die hätte verhindert werden können.
-
-Und nun die Empfehlung für den Arbeitsweg. Für die Hinfahrt passen Ronzheimer mit Margarete Klein, einundvierzig Minuten, und danach Ohne Aktien wird schwer, sechzehn Minuten, zusammen knapp eine Stunde: erst die Weltlage, dann die Märkte, und beide Folgen greifen die Themen auf, die heute auch in der Presseschau stehen. Für den Rückweg empfehle ich Der Rest ist Geschichte über die politische Mitte, achtundfünfzig Minuten, weil die Folge die Wahl in Sachsen-Anhalt am kommenden Dienstag historisch einordnet. Wer lieber über die großen Linien nachdenkt, nimmt stattdessen Lanz und Precht, die mit gut einer Stunde ebenfalls genau passen.
-
-Zu jeder Folge kannst du nachfragen, ich habe die Transkripte hier.
+Dieser Teil ist heute nicht belegt.
