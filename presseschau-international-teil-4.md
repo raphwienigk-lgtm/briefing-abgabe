@@ -1,10 +1,4 @@
-Stand: 05.12.2026
-Teil 4 von 4
+Stand: 06.12.2026
+Teil 4 von 3
 
-Zum letzten Thema, das nur eine, aber eine sehr deutliche Stimme hat. In einem texanischen Militärgefängnis soll an diesem Samstag der frühere Militärpsychiater Nidal Hasan erschossen werden, der dreizehn Soldaten getötet hat. Der Oberste Gerichtshof hat einen Aufschub abgelehnt. Die spanische Zeitung EL PAÍS schreibt in ihrem Leitartikel unter der Überschrift „Barbarei, als Gerechtigkeit verkleidet“: „Die Hinrichtung hätte noch makabrer sein können. Sie hätte im Internet übertragen werden können. Das war die Absicht von Verteidigungsminister Pete Hegseth. Präsident Donald Trump, mit seinem unbestreitbaren Gespür für Vermarktung, lehnte die entsetzliche Idee ab. Die Ästhetik kann jedoch die Ethik nicht verdecken.“ Und weiter: „Die Vereinigten Staaten sind die einzige Demokratie der Welt, die jedes Jahr Menschen hinrichtet, mehr als tausend in diesem Jahrhundert. Der politische Opportunismus des Weißen Hauses rund um die Todesstrafe ist abstoßend. Hoffentlich stärkt er wenigstens jene, die keine Rache mehr wollen, die sich als Gerechtigkeit verkleidet.“
-
-Zum Schluss ein Blick auf die amerikanische Football-Liga NFL. Mike Florio von PRO FOOTBALL TALK beim Sender NBC hat ein Problem ausgemacht: „Die NFL hat in diesem Jahr ein Quarterback-Problem. Das Problem ist, dass viel zu viele Quarterbacks Spiele begonnen haben.“ Nach zwölf Spieltagen seien es sechsundfünfzig verschiedene Spielmacher gewesen, mehr als in jedem anderen Jahr außer der Streiksaison neunzehnhundertsiebenundachtzig, und an diesem Wochenende kommen mit den Startern bei den Cardinals und den Saints mindestens zwei weitere hinzu.
-
-Und bei ESPN nimmt sich Dan Graziano im Jahr des sechzigsten Super Bowl die Auszeichnung für den wertvollsten Spieler des Finales vor: „Sie wird in der Regel hastig vergeben, in den letzten Minuten eines Spiels, das manchmal noch gar nicht entschieden ist. Manchmal kann sie sich überstürzt oder sogar zufällig anfühlen. Aber sie prägt Vermächtnisse.“
-
-Das war die internationale Presseschau. Zu jeder Stimme kannst du nachfragen.
+Dieser Teil ist heute nicht belegt.
