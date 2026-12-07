@@ -1,8 +1,4 @@
-Stand: 06.12.2026
-Teil 3 von 3
+Stand: 07.12.2026
+Teil 3 von 2
 
-Nun zu den älteren Folgen der Woche, die fünf interessantesten in Kürze. Bei Ronzheimer lohnt der erste Teil des Habeck-Gesprächs mit dem Titel „Die geheime Warnung vor Putins Angriff", in dem Habeck von den amerikanischen Warnungen vor dem russischen Großangriff und dem Umgang der deutschen Geheimdienste damit erzählt; ebenfalls dort analysiert die Russland-Expertin Margarete Klein von der Stiftung Wissenschaft und Politik in „Die gefährlichste Phase des Krieges hat begonnen", warum Moskau gezielt die europäischen Unterstützer der Ukraine unter Druck setzt. Doppelgänger fragt in Folge sechshundertzwanzig, wie nah künstliche Intelligenz am Knacken heutiger Verschlüsselung ist, nachdem große Technologiekonzerne gemeinsam zu neuer Verschlüsselung aufgerufen haben, und begleitet Jensen Huangs elfstündige Aussage vor dem amerikanischen Senat. Ohne Aktien wird schwer widmet dem mit sechsundneunzig Jahren gestorbenen Warren Buffett eine Sonderfolge über seine Anfänge, Berkshire Hathaway und seine größten Fehler. Und Der Rest ist Geschichte fragt unter dem Titel „Aufstieg der Rechten – Hat die Mitte versagt?", wie die AfD ehemalige Volksparteien verdrängt und den Raum der politischen Mitte schrumpfen lässt.
-
-Für den Arbeitsweg, eine Stunde hin und eine zurück, mein Vorschlag: Auf dem Hinweg Habeck, zweiter Teil, mit gut einer Stunde fast genau passend und inhaltlich das Gewichtigste des Tages, vor allem wegen der Gasspeicher und seiner Erklärung für den Rechtsruck. Auf dem Rückweg etwas Leichteres: Fast and Curious mit fünfundfünfzig Minuten, und wenn noch Zeit bleibt, die dreiminütige Sternzeit über das Spiegelteleskop hinterher. Wer lieber etwas Handfestes aus der Wirtschaft hört, nimmt stattdessen das Nestlé-Gespräch, das mit einer Stunde und zwölf Minuten allerdings etwas über die Fahrzeit hinausgeht. Wolffsohn und Leake sind mit anderthalb beziehungsweise fast vier Stunden eher etwas für das Wochenende.
-
-Zu jeder Folge kannst du nachfragen, ich habe die Transkripte hier.
+Dieser Teil ist heute nicht belegt.
