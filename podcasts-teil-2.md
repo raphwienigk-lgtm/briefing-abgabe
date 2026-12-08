@@ -1,12 +1,4 @@
-Stand: 07.12.2026
-Teil 2 von 2
+Stand: 08.12.2026
+Teil 2 von 1
 
-Zu Natur und Landwirtschaft. In Defense of Plants, auf Englisch, dreiundfünfzig Minuten, „Lessons From an Arboretum": Gastgeber Matt spricht mit Jack Monsted, der im Staatsarboretum von Virginia einen Lehrpfad mit heimischen Pflanzen betreut. Die Folge beginnt mit einer kuriosen Geschichte. Der erste Direktor pflanzte in den dreißiger Jahren alles, was ihm die Bodenschutzbehörde an schnellwachsenden Arten schickte, und heute stehen dort rund achtzig Acres, also gut dreißig Hektar, fast nichts als eingeschleppter Kreuzdorn, dazu Monokulturen einer japanischen Brombeere. Monsted konnte das bis zu Pflanzkarten von neunzehnhundertneununddreißig zurückverfolgen. Seit zweitausendzwanzig versucht das Team in mehreren Projekten, die Flächen zurückzugewinnen, und sieht erste Erfolge; wie genau, kommt im späteren Teil der Folge. Schön für alle, die sich für Renaturierung und Agroforst interessieren.
-
-Und die Sternzeit, zwei Dreiminüter von Dirk Lorenzen: Am Sonntag ging es um den Weihnachtsstern, den es astronomisch nie gegeben hat, wie selbst die Astronomen der päpstlichen Sternwarte betonen, und am Montag um Carl Friedrich Gauß, dessen Bahnberechnung den verlorenen Kleinplaneten Ceres wiederfinden ließ und der dafür ein leuchtendes Denkmal auf dem Göttinger Busbahnhof bekommen hat.
-
-Aus den älteren Folgen der Woche fünf Empfehlungen. Bei Ronzheimer das zweiteilige Gespräch mit Robert Habeck, im ersten Teil über die Warnungen der Amerikaner vor Putins Großangriff und die internen Debatten der Regierung damals. Ebenfalls bei Ronzheimer die Russland-Expertin Margarete Klein darüber, warum der Krieg gerade auf allen Ebenen eskaliert. Bei Doppelgänger knapp zwei Stunden darüber, wie nah künstliche Intelligenz dem Knacken der Verschlüsselung ist und was Jensen Huang vor dem Senat zurücknehmen musste. Im Hörsaal die frühere Verfassungsrichterin Susanne Baer mit der Frage, ob das Grundgesetz unsere Freiheit vor Tech-Monopolen schützen kann. Und bei Der Rest ist Geschichte eine Stunde über den Aufstieg der Rechten und die Frage, ob die Mitte versagt hat, passend zur Wahl am Dienstag.
-
-Für den Arbeitsweg mein Vorschlag: Auf dem Hinweg zuerst Ronzheimer zu Sachsen-Anhalt, vierundvierzig Minuten, damit du weißt, was am Dienstag auf dem Spiel steht, dann Ohne Aktien wird schwer mit vierzehn Minuten, zusammen knapp eine Stunde. Auf dem Rückweg Wissenschaft im Brennpunkt über Forschung und China, neunundzwanzig Minuten, und danach Susanne Baer im Hörsaal mit ebenfalls neunundzwanzig Minuten, beide Folgen kreisen um die Frage, wie viel Freiheit eine Gesellschaft sich gegenüber mächtigen Staaten und Konzernen leisten kann. Wer lieber Geschichte hört, nimmt stattdessen Der Rest ist Geschichte, achtundfünfzig Minuten, das füllt den Rückweg allein.
-
-Zu jeder Folge kannst du nachfragen, ich habe die Transkripte hier.
+Dieser Teil ist heute nicht belegt.
