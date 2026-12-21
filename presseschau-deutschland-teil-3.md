@@ -1,6 +1,4 @@
-Stand: 20.12.2026
-Teil 3 von 3
+Stand: 21.12.2026
+Teil 3 von 2
 
-Die ganze Sendung dauert zweiunddreißig Minuten.
-
-Das war die deutschsprachige Presseschau. Zu jeder Stimme kannst du nachfragen.
+Dieser Teil ist heute nicht belegt.
