@@ -1,4 +1,4 @@
-Stand: 24.12.2026
+Stand: 25.12.2026
 Teil 4 von 2
 
 Dieser Teil ist heute nicht belegt.
