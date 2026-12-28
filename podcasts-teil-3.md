@@ -1,4 +1,8 @@
-Stand: 27.12.2026
-Teil 3 von 2
+Stand: 28.12.2026
+Teil 3 von 3
 
-Dieser Teil ist heute nicht belegt.
+Aus den älteren Folgen der Woche die fünf interessantesten in aller Kürze. Im OMR Podcast zieht der Personio-Gründer Hanno Renner unter dem Titel „Zerstört KI euer Geschäftsmodell?" Bilanz, nachdem sein Unternehmen zweitausendzweiundzwanzig mit achteinhalb Milliarden Dollar bewertet war und dann Zinswende und Wirtschaftsflaute kamen. Bei Doppelgänger geht es um die Frage, warum McKinsey ausgerechnet seine größten Nutzer künstlicher Intelligenz bremst, dazu um einen niederländischen Verkaufsstopp für Metas KI-Brille und neue Exportkontrollen für Chips. Im Hörsaal räumt der Migrationsforscher Hein de Haas mit Mythen über Migration auf und erklärt, warum Einreisebeschränkungen oft zu mehr Zuwanderung führen. Wissenschaft im Brennpunkt fragt in „Leonardos Gene", ob sich das Universalgenie Leonardo da Vinci aus seinem Erbgut erklären lässt. Und bei Ronzheimer erklärt die Journalistin Julie Kurz in „Inside AfD", mit welcher Strategie Alice Weidel jetzt das Kanzleramt anpeilt.
+
+Für den Arbeitsweg, eine Stunde hin und eine zurück, schlage ich Folgendes vor. Auf dem Hinweg zuerst Ronzheimer mit Nico Lange, neunundvierzig Minuten, weil es die politisch dichteste Folge des Tages ist und die Lage an der Nato-Ostflanke gut einordnet, danach Ohne Aktien wird schwer mit vierzehn Minuten. Das ergibt gut eine Stunde und einen leichteren Ausklang. Auf dem Rückweg das Silvester-Special von OMR Education mit einer Stunde und zwei Minuten, weil die drei Beispiele für Automatisierung so konkret sind, dass man direkt Ideen für die eigene Arbeit mitnimmt. Wer abends lieber etwas Ruhigeres hört, nimmt stattdessen Radiowissen über die Solomütter mit dreiundzwanzig Minuten, dazu die beiden Sternzeit-Folgen und den Anfang des Raupengesprächs bei In Defense of Plants.
+
+Zu jeder Folge kannst du nachfragen, ich habe die Transkripte hier.
